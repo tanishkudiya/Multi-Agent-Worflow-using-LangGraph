@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+travel_plans/
+langModel/
+venv/
+.venv/
